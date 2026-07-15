@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netflix-data-engineering-luigi"
+version = "1.0.0"
+description = "A Luigi-orchestrated ETL and visualization pipeline for Netflix catalogue data."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Yasmine Sellaouti" }
+]
+dependencies = [
+  "luigi>=3.4",
+  "matplotlib>=3.7",
+  "pandas>=2.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+  "ruff>=0.4"
+]
+
+[project.scripts]
+run-netflix-pipeline = "netflix_luigi_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"

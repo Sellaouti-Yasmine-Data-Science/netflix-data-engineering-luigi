@@ -1,0 +1,12 @@
+name: netflix-data-engineering
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - matplotlib>=3.7
+  - pandas>=2.0
+  - pip
+  - pip:
+      - luigi>=3.4
+      - pytest>=7.4
+      - ruff>=0.4

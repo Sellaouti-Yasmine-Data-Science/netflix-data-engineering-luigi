@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Netflix Data Engineering Pipeline with Luigi"
+type: software
+authors:
+  - family-names: Sellaouti
+    given-names: Yasmine
+version: 1.0.0
+date-released: 2026-07-15
+license: MIT
+keywords:
+  - data engineering
+  - ETL
+  - Luigi
+  - workflow orchestration
+  - Netflix
+  - Python
